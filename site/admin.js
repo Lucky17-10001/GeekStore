@@ -32,6 +32,9 @@ function carregarProdutos() {
 
                 row.innerHTML = `
                     <td>${produto.nome}</td>
+                    <td>
+                        <img src="${produto.imagem_url}" alt="${produto.nome}" class="imagem-produto">
+                    </td>
                     <td>${produto.categoria}</td>
                     <td>R$ ${Number(produto.preco).toFixed(2)}</td>
                     <td>${produto.quantidade}</td>

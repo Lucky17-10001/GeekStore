@@ -166,3 +166,8 @@ p{
     color: var(--accent-color);
     margin-bottom: 20px;
 }
+#produtos-container img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+}

@@ -102,3 +102,8 @@ input:not([type="radio"]):not([type="checkbox"]), select, textarea{
 .opcoes-condicao label{
     margin-bottom: 0;
 }
+.imagem-produto {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
