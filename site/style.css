@@ -167,7 +167,71 @@ p{
     margin-bottom: 20px;
 }
 #produtos-container img {
-    width: 180px;
+    width: 100%;
+    max-width: 220px;
     height: 180px;
     object-fit: contain;
+}
+#produtos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 20px;
+}
+/* Tablets */
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    header ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #inicio {
+        padding: 30px 20px;
+    }
+
+    #inicio h2 {
+        font-size: 1.7em;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+    main {
+        padding: 14px;
+    }
+
+    .header h1 {
+        font-size: 1.6em;
+    }
+
+    header ul {
+        gap: 10px;
+    }
+
+    #inicio {
+        padding: 25px 15px;
+        font-size: 1em;
+    }
+
+    #inicio h2 {
+        font-size: 1.5em;
+    }
+
+    #sobre {
+        padding: 20px;
+    }
+
+    #categorias ul {
+        padding: 5px;
+    }
 }

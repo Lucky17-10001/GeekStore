@@ -18,6 +18,7 @@ function exibirProdutos(produtos) {
     produtosContainer.innerHTML = '';
     produtos.forEach(produto => {
         const produtoElement = document.createElement('div');
+        produtoElement.className = 'product-item';
         produtoElement.innerHTML = `
             <img src="${produto.imagem_url}" alt="${produto.nome}">
             <h3>${produto.nome}</h3>
